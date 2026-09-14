@@ -245,7 +245,8 @@ public class ControleQualiteFragment extends Fragment {
         if (controleQualiteID.endsWith("B"))
             return "B";
 
-        return "";
+        // Une seule ligne : elle est toujours considérée comme la ligne A
+        return "A";
     }
 
     private void updateUI() {

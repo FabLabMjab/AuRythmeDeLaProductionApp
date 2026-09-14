@@ -373,6 +373,7 @@ public class ChefEquipeFragment extends Fragment {
         if (chefEquipeID.endsWith("B"))
             return "B";
 
-        return "";
+        // Une seule ligne : elle est toujours considérée comme la ligne A
+        return "A";
     }
 }

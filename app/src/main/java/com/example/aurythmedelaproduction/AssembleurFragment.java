@@ -264,7 +264,8 @@ public class AssembleurFragment extends Fragment {
         if (assembleurId.endsWith("B"))
             return "B";
 
-        return "";
+        // Une seule ligne : elle est toujours considérée comme la ligne A
+        return "A";
     }
 
     private void sendHelpRequest() {

@@ -309,7 +309,8 @@ public class MecanicienFragment extends Fragment {
         if (mecanicienID.endsWith("B"))
             return "B";
 
-        return "";
+        // Une seule ligne : elle est toujours considérée comme la ligne A
+        return "A";
     }
 
     private List<Integer> getImagesForConfig() {

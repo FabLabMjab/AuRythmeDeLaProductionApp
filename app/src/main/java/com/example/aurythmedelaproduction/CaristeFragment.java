@@ -360,7 +360,8 @@ public class CaristeFragment extends Fragment {
         if (caristeID.endsWith("B"))
             return "B";
 
-        return "";
+        // Une seule ligne : elle est toujours considérée comme la ligne A
+        return "A";
     }
 
     private void playHelpSound() {
