@@ -4,10 +4,10 @@
     <selectionStates>
       <SelectionState runConfigName="app">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-04-09T15:27:04.081919800Z">
+        <DropdownSelection timestamp="2026-08-08T17:57:30.840763400Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="PhysicalDevice" identifier="serial=R5GL103AXXX" />
+              <DeviceId pluginId="PhysicalDevice" identifier="serial=R5GL103AZWY" />
             </handle>
           </Target>
         </DropdownSelection>
@@ -26,6 +26,11 @@
             <Target type="DEFAULT_BOOT">
               <handle>
                 <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\benbus\.android\avd\Pixel_Tablet_3.avd" />
+              </handle>
+            </Target>
+            <Target type="DEFAULT_BOOT">
+              <handle>
+                <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\benbus\.android\avd\Pixel_Tablet_4.avd" />
               </handle>
             </Target>
           </targets>
