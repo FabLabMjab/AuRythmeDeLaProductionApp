@@ -127,7 +127,7 @@
         <item>• Tous les postes sont occupés</item>
     </string-array>
     <string-array name="plan_notes_case14">
-        <item>• Tous les postes sont occupés</item>
+        <item>• Un sous-assembleur supplémentaire, qui gère les deux postes de sous-assemblage</item>
     </string-array>
     <string-array name="plan_notes_case15">
         <item>• Tous les postes sont occupés</item>
@@ -137,28 +137,28 @@
         <item>• Le contrôleur qualité occupe également le rôle de l\'expédition pour les deux lignes</item>
     </string-array>
     <string-array name="plan_notes_case17">
-        <item>• Le chef d\'équipe occupe également le rôle de mécanicien pour les deux lignes</item>
-        <item>• Le contrôleur qualité occupe également le rôle de l\'expédition pour la ligne B</item>
+        <item>• Le chef d\'équipe occupe également le rôle de mécanicien pour la ligne B</item>
+        <item>• Le contrôleur qualité occupe également le rôle de l\'expédition pour les deux lignes</item>
     </string-array>
     <string-array name="plan_notes_case18">
-        <item>• Le chef d\'équipe occupe également le rôle de mécanicien pour les deux lignes</item>
+        <item>• Le contrôleur qualité occupe également le rôle de l\'expédition pour les deux lignes</item>
     </string-array>
     <string-array name="plan_notes_case19">
-        <item>• Le chef d\'équipe occupe également le rôle de mécanicien pour la ligne B</item>
+        <item>• Le contrôleur qualité occupe également le rôle de l\'expédition pour la ligne B</item>
     </string-array>
     <string-array name="plan_notes_case20">
         <item>• Le chef d\'équipe occupe également le rôle de mécanicien pour les deux lignes</item>
         <item>• Le contrôleur qualité occupe également le rôle de l\'expédition pour les deux lignes</item>
     </string-array>
     <string-array name="plan_notes_case21">
-        <item>• Le chef d\'équipe occupe également le rôle de mécanicien pour les deux lignes</item>
-        <item>• Le contrôleur qualité occupe également le rôle de l\'expédition pour la ligne B</item>
+        <item>• Le chef d\'équipe occupe également le rôle de mécanicien pour la ligne B</item>
+        <item>• Le contrôleur qualité occupe également le rôle de l\'expédition pour les deux lignes</item>
     </string-array>
     <string-array name="plan_notes_case22">
-        <item>• Le chef d\'équipe occupe également le rôle de mécanicien pour les deux lignes</item>
+        <item>• Le contrôleur qualité occupe également le rôle de l\'expédition pour les deux lignes</item>
     </string-array>
     <string-array name="plan_notes_case23">
-        <item>• Le chef d\'équipe occupe également le rôle de mécanicien pour la ligne B</item>
+        <item>• Le contrôleur qualité occupe également le rôle de l\'expédition pour la ligne B</item>
     </string-array>
     <string-array name="plan_notes_case24">
         <item>• Tous les postes sont occupés</item>
@@ -170,10 +170,10 @@
         <item>• Tous les postes sont occupés</item>
     </string-array>
     <string-array name="plan_notes_case27">
-        <item>• Un sous-assembleur supplémentaire pour la ligne A</item>
+        <item>• Un sous-assembleur supplémentaire pour la ligne A, qui gère les deux postes de sous-assemblage</item>
     </string-array>
     <string-array name="plan_notes_case28">
-        <item>• Tous les postes sont occupés</item>
+        <item>• Un sous-assembleur supplémentaire pour la ligne B, qui gère les deux postes de sous-assemblage</item>
     </string-array>
     <string-array name="plan_notes_case29">
         <item>• Un sous-assembleur supplémentaire pour la ligne A</item>

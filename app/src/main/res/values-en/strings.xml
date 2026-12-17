@@ -136,28 +136,28 @@
         <item>• Quality controller also handles shipping for both lines</item>
     </string-array>
     <string-array name="plan_notes_case17">
-        <item>• Team leader also acts as mechanic for both lines</item>
-        <item>• Quality controller also handles shipping for line B</item>
+        <item>• Team leader also acts as mechanic for line B</item>
+        <item>• Quality controller also handles shipping for both lines</item>
     </string-array>
     <string-array name="plan_notes_case18">
-        <item>• Team leader also acts as mechanic for both lines</item>
+        <item>• Quality controller also handles shipping for both lines</item>
     </string-array>
     <string-array name="plan_notes_case19">
-        <item>• Team leader also acts as mechanic for line B</item>
+        <item>• Quality controller also handles shipping for line B</item>
     </string-array>
     <string-array name="plan_notes_case20">
         <item>• Team leader also acts as mechanic for both lines</item>
         <item>• Quality controller also handles shipping for both lines</item>
     </string-array>
     <string-array name="plan_notes_case21">
-        <item>• Team leader also acts as mechanic for both lines</item>
-        <item>• Quality controller also handles shipping for line B</item>
+        <item>• Team leader also acts as mechanic for line B</item>
+        <item>• Quality controller also handles shipping for both lines</item>
     </string-array>
     <string-array name="plan_notes_case22">
-        <item>• Team leader also acts as mechanic for both lines</item>
+        <item>• Quality controller also handles shipping for both lines</item>
     </string-array>
     <string-array name="plan_notes_case23">
-        <item>• Team leader also acts as mechanic for line B</item>
+        <item>• Quality controller also handles shipping for line B</item>
     </string-array>
     <string-array name="plan_notes_case24">
         <item>• All workstations are fulfilled</item>
@@ -169,10 +169,10 @@
         <item>• All workstations are fulfilled</item>
     </string-array>
     <string-array name="plan_notes_case27">
-        <item>• Line A has one more assembly worker</item>
+        <item>• Line A has one more assembly worker, who handles all of the subassembly</item>
     </string-array>
     <string-array name="plan_notes_case28">
-        <item>• All workstations are fulfilled</item>
+        <item>• Line B has one more assembly worker, who handles all of the subassembly</item>
     </string-array>
     <string-array name="plan_notes_case29">
         <item>• Line A has one more assembly worker</item>
